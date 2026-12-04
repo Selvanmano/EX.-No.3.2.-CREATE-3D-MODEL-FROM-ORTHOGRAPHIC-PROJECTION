@@ -57,8 +57,8 @@ Cut, and set Extent = All (or through the arch wall down into the internal cavit
 <img width="736" height="567" alt="image" src="https://github.com/user-attachments/assets/804929d9-4138-468f-a0f7-3a09cb88e26e" />
 
 ## OUTPUT:
+<img width="813" height="575" alt="image" src="https://github.com/user-attachments/assets/59eec4c9-0ce9-4f55-b864-daaa2a6fc5c1" />
 
-<img width="762" height="541" alt="image" src="https://github.com/user-attachments/assets/ef1c7f93-0249-4401-be7f-1081eb0ed55d" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
